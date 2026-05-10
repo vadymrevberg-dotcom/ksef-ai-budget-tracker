@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2023/06/29/12648/">
+    <Fa>
+        <FakturaWiersz>
+            <P_7>Pustak ceramiczny Porotherm 25</P_7>
+            <P_8A>szt</P_8A>
+            <P_8B>1200.00</P_8B>
+        </FakturaWiersz>
+        <FakturaWiersz>
+            <P_7>Cement Portlandzki CEM I 42,5</P_7>
+            <P_8A>worek</P_8A>
+            <P_8B>50.00</P_8B>
+        </FakturaWiersz>
+    </Fa>
+</Faktura>
